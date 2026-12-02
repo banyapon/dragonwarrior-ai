@@ -1,11 +1,12 @@
-# codeG01 — Dragon Warrior II : Betrayal 🐉
+# Dragon Warrior II : Betrayal
 
-▶️ **Play:** https://banyapon.github.io/codeG01/ — boots straight into the game (Godot 4.3 Web / WebGL 2, fullscreen, landscape).
+▶️ **Play:** https://banyapon.github.io/dragonwarrior-ai/ — boots straight into the game (Godot 4.3 Web / WebGL 2, fullscreen, landscape).
 
 ![title](docs/01_title.jpg)
 
-> codeG01 was first a card-deck RPG prototype. That version is preserved at tag [`card-rpg-v1`](https://github.com/banyapon/codeG01/tree/card-rpg-v1).
-> This is the same game as [codeG02](https://github.com/banyapon/codeG02) (BONE WYRM) re-skinned: same raw, heavy-shadow in-game art as codeG02 (darker parallax, rim-lit rider), with new black/white/red ink cutscenes, item-based weapons and CC0 music.
+> Public source for the raw-graphics build of **Dragon Warrior II : Betrayal**. The game was developed in [`banyapon/codeG01`](https://github.com/banyapon/codeG01); this repo is a full-source copy (history and tags included) so it can be played at this URL.
+> codeG01 was first a card-deck RPG prototype, preserved here at tag [`card-rpg-v1`](https://github.com/banyapon/dragonwarrior-ai/tree/card-rpg-v1).
+> The in-game art is the same raw, heavy-shadow look as [codeG02](https://github.com/banyapon/codeG02) (BONE WYRM), with black/white/red ink cutscenes, item-based weapons and CC0 music.
 
 ## About
 
@@ -81,11 +82,11 @@ godot --headless --path . --export-release "Web" build/web/index.html
 ```
 Web preset: threads **off** (no COOP/COEP headers needed on GitHub Pages), canvas resize policy *adaptive*,
 stretch `canvas_items` + `expand`, head include adds fullscreen-on-tap, `screen.orientation.lock('landscape')`
-and a rotate-your-device overlay. CI (`.github/workflows/deploy-web.yml`) tests, exports and deploys to Pages on every push.
+and a rotate-your-device overlay. CI (`.github/workflows/deploy-web.yml`) tests, exports and deploys to Pages on every push, and `tools/inject_og.py` adds Open Graph / Twitter Card tags plus `og-image.jpg` so link previews work. The same web export (threads off) is also deployed to Vercel.
 
 ## Credits & licenses
 - **Music:** five CC0 tracks from OpenGameArt.org by qubodup, nene, Emma_MA and cynicmusic. Titles and links are in [CREDITS.md](CREDITS.md).
 - **Art:** AI-generated from the author's prompts, then keyed / sliced / ink-graded with the scripts in `tools/`. Prototype art — review before commercial use.
 - **Fonts:** [Pirata One](https://fonts.google.com/specimen/Pirata+One) (© 2012 Rodrigo Fuenzalida, Nicolas Massi) and [Crimson Text](https://fonts.google.com/specimen/Crimson+Text) (© 2010 The Crimson Text Project Authors), both **SIL Open Font License 1.1** — `fonts/OFL-*.txt`.
 
-Save data: `user://dw2_betrayal.save` (separate from codeG02). Prototype series: **codeG01, codeG02 …** — one repo per prototype. by Banyapon Poolsawas
+Save data: `user://dw2_betrayal.save` (same slot as the codeG01 build, separate from codeG02). by Banyapon Poolsawas

@@ -1,4 +1,4 @@
-# Credits — Dragon Warrior II : Betrayal (codeG01)
+# Credits — Dragon Warrior II : Betrayal
 
 Game design & code: **Banyapon Poolsawas**
 
