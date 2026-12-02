@@ -4,3 +4,4 @@ __pycache__/
 *.tmp
 .DS_Store
 export_credentials.cfg
+.vercel/

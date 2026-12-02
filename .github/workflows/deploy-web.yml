@@ -47,7 +47,7 @@ jobs:
           mkdir -p build/web
           godot --headless --path . --export-release "Web" build/web/index.html
           test -f build/web/index.html && test -f build/web/index.wasm && test -f build/web/index.pck
-          python3 tools/inject_og.py build/web/index.html https://banyapon.github.io/dragonwarrior-ai
+          sh tools/inject_og.sh build/web/index.html https://banyapon.github.io/dragonwarrior-ai
           cp web/vercel.json build/web/vercel.json
           touch build/web/.nojekyll
           grep -q 'property="og:image"' build/web/index.html
