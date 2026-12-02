@@ -1,6 +1,6 @@
 # Dragon Warrior II : Betrayal
 
-▶️ **Play:** https://banyapon.github.io/dragonwarrior-ai/ — boots straight into the game (Godot 4.3 Web / WebGL 2, fullscreen, landscape).
+▶️ **Play:** https://banyapon.github.io/dragonwarrior-ai/ (GitHub Pages) or https://dragonwarrior-ai.vercel.app/ (Vercel) — boots straight into the game (Godot 4.3 Web / WebGL 2, fullscreen, landscape).
 
 ![title](docs/01_title.jpg)
 
